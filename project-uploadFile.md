@@ -8,9 +8,9 @@
 ```
 {
 "code": 200,
-"data": {
-"pic_src": "http://www.coding-show.com/upload/2017/1/19/148479803862522d3c23e7324bc25.jpg"
-}
+    "data": {
+        "pic_src": "http://www.coding-show.com/upload/2017/1/19/148479803862522d3c23e7324bc25.jpg"
+    }
 }
 ```
 * `code`表示状态
