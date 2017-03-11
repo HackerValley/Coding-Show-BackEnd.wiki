@@ -44,12 +44,12 @@ project_model {
 ```
 developer_model {
   _id: Schema.Types.ObjectId, //id
-  uid: String, // 用户id
+  uid: Schema.Types.ObjectId, // 用户id
   avator: String,
   nickname: String
-  pid: String, // 参与项目id
-  dev_skills: Array, // 开发技术栈
-  application_time: Date //申请时间
+  pid: Schema.Types.ObjectId, // 参与项目id
+  dev_skills: {type:[Number],default:[]}, // 开发技术栈
+  create_time: Date //申请时间
 }
 ```
 ## 留言板数据实体 
